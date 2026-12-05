@@ -1,0 +1,28 @@
+{
+  "name": "impVPN JSON",
+  "profile": "JSONSUB",
+  "version": "202612040409",
+  "last_updated": 1796357834,
+  "rule_set": [],
+  "route_rules": [],
+  "dns_rules": [],
+  "dns_servers": {
+    "domestic": {
+      "type": "https",
+      "server": "77.88.8.8",
+      "detour": "direct"
+    },
+    "remote": {
+      "type": "https",
+      "server": "8.8.8.8",
+      "detour": "proxy"
+    }
+  },
+  "final": "proxy",
+  "usage": {
+    "rule_set": "вставить в route.rule_set",
+    "route_rules": "добавить в route.rules ПОСЛЕ правил sniff/hijack-dns/ip_is_private",
+    "dns_rules": "добавить в dns.rules ПЕРЕД правилом query_type A -> fakeip",
+    "note": "download_detour у rule_set обязан быть direct, иначе туннель не поднимется на холодном старте"
+  }
+}
