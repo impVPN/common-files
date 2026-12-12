@@ -1,0 +1,2 @@
+https://github.com/jameszeroX/XKeen/tree/ff47cf028260ccb5ea6ab0d58c1369ac64bc0565
+sha256 xkeen.tar.gz: d0289b25520e400bf1ccb6c0ec38da90ec7c1e1ba0e13f39aa534f4435772d6d

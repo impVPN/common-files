@@ -1,0 +1,72 @@
+{
+  "version": "202612091629",
+  "geoip_tag": "202612091629",
+  "geosite_tag": "202612050717",
+  "built_at": 1796876234,
+  "base_url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629",
+  "geo": {
+    "geoip": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/geo/geoip.dat",
+    "geosite": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/geo/geosite.dat"
+  },
+  "profiles": [
+    "DEFAULT",
+    "WHITELIST",
+    "JSONSUB"
+  ],
+  "clients": {
+    "happ": {
+      "DEFAULT": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/DEFAULT.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/DEFAULT.DEEPLINK"
+      },
+      "WHITELIST": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/WHITELIST.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/WHITELIST.DEEPLINK"
+      },
+      "JSONSUB": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/JSONSUB.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/HAPP/JSONSUB.DEEPLINK"
+      }
+    },
+    "incy": {
+      "DEFAULT": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/DEFAULT.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/DEFAULT.DEEPLINK"
+      },
+      "WHITELIST": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/WHITELIST.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/WHITELIST.DEEPLINK"
+      },
+      "JSONSUB": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/JSONSUB.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/INCY/JSONSUB.DEEPLINK"
+      }
+    },
+    "resultv": {
+      "DEFAULT": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/DEFAULT.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/DEFAULT.DEEPLINK"
+      },
+      "WHITELIST": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/WHITELIST.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/WHITELIST.DEEPLINK"
+      },
+      "JSONSUB": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/JSONSUB.JSON",
+        "deeplink": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/202612091629/RESULTV/JSONSUB.DEEPLINK"
+      }
+    },
+    "singbox": {
+      "DEFAULT": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/DEFAULT.json"
+      },
+      "WHITELIST": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/WHITELIST.json"
+      },
+      "JSONSUB": {
+        "json": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/JSONSUB.json"
+      },
+      "rule_set_base": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set"
+    }
+  }
+}

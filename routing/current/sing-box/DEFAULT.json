@@ -1,0 +1,266 @@
+{
+  "name": "impVPN Routing",
+  "profile": "DEFAULT",
+  "version": "202612111923",
+  "last_updated": 1797049034,
+  "rule_set": [
+    {
+      "type": "remote",
+      "tag": "geoip-direct",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geoip-direct.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geoip-private",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geoip-private.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-apple",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-apple.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-category-ads",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-category-ads.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-category-ru",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-category-ru.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-epicgames",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-epicgames.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-escapefromtarkov",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-escapefromtarkov.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-faceit",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-faceit.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-github",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-github.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-google-play",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-google-play.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-microsoft",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-microsoft.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-pinterest",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-pinterest.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-private",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-private.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-riot",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-riot.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-steam",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-steam.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-telegram",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-telegram.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-torrent",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-torrent.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-twitch",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-twitch.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-twitch-ads",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-twitch-ads.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-whitelist",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-whitelist.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-win-spy",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-win-spy.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    },
+    {
+      "type": "remote",
+      "tag": "geosite-youtube",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/impVPN/common-files/main/routing/current/sing-box/rule-set/geosite-youtube.srs",
+      "download_detour": "direct",
+      "update_interval": "1d"
+    }
+  ],
+  "route_rules": [
+    {
+      "rule_set": [
+        "geosite-win-spy",
+        "geosite-torrent",
+        "geosite-category-ads"
+      ],
+      "action": "reject"
+    },
+    {
+      "rule_set": [
+        "geosite-google-play",
+        "geosite-github",
+        "geosite-twitch-ads",
+        "geosite-youtube",
+        "geosite-telegram"
+      ],
+      "outbound": "proxy"
+    },
+    {
+      "rule_set": [
+        "geosite-private",
+        "geosite-category-ru",
+        "geosite-whitelist",
+        "geosite-microsoft",
+        "geosite-apple",
+        "geosite-epicgames",
+        "geosite-riot",
+        "geosite-escapefromtarkov",
+        "geosite-steam",
+        "geosite-twitch",
+        "geosite-pinterest",
+        "geosite-faceit"
+      ],
+      "outbound": "direct"
+    },
+    {
+      "rule_set": [
+        "geoip-private",
+        "geoip-direct"
+      ],
+      "outbound": "direct"
+    }
+  ],
+  "dns_rules": [
+    {
+      "rule_set": [
+        "geosite-private",
+        "geosite-category-ru",
+        "geosite-whitelist",
+        "geosite-microsoft",
+        "geosite-apple",
+        "geosite-epicgames",
+        "geosite-riot",
+        "geosite-escapefromtarkov",
+        "geosite-steam",
+        "geosite-twitch",
+        "geosite-pinterest",
+        "geosite-faceit"
+      ],
+      "server": "domestic"
+    }
+  ],
+  "dns_servers": {
+    "domestic": {
+      "type": "https",
+      "server": "77.88.8.8",
+      "detour": "direct"
+    },
+    "remote": {
+      "type": "https",
+      "server": "8.8.8.8",
+      "detour": "proxy"
+    }
+  },
+  "final": "proxy",
+  "usage": {
+    "rule_set": "вставить в route.rule_set",
+    "route_rules": "добавить в route.rules ПОСЛЕ правил sniff/hijack-dns/ip_is_private",
+    "dns_rules": "добавить в dns.rules ПЕРЕД правилом query_type A -> fakeip",
+    "note": "download_detour у rule_set обязан быть direct, иначе туннель не поднимется на холодном старте"
+  }
+}
